@@ -1,0 +1,18 @@
+# Build Challenge - Intuit
+# Python Standard Library Only - No External Dependencies Required
+
+# This project uses only Python's standard library modules:
+# - threading (for Assignment 1)
+# - queue (for Assignment 1)
+# - csv (for Assignment 2)
+# - functools (for Assignment 2)
+# - collections (for Assignment 2)
+# - unittest (for testing)
+# - typing (for type hints)
+
+# Python Version Requirement
+# python>=3.8
+
+# No external packages are required for this project.
+# All functionality is implemented using Python's built-in standard library.
+
